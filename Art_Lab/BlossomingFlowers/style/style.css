@@ -8,6 +8,12 @@
 :root {
   --dark-color: #000;
 }
+/* The leaves sway past the edge while the flowers grow. Hiding the overflow
+   on body alone isn't enough on iOS Safari, which lets the page be dragged
+   sideways unless the root clips it too. */
+html {
+  overflow-x: hidden;
+}
 body {
   display: flex;
   align-items: flex-end;
